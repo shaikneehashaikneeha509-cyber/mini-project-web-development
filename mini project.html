@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>ExploreX - Travel Website</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f0f8ff;
+        }
+
+        header {
+            background-color: #073b4c;
+            color: white;
+            padding: 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 10px;
+        }
+
+        .hero {
+            height: 450px;
+            background-image: url("https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=1500");
+            background-size: cover;
+            background-position: center;
+            display: flex;
+            align-items: center;
+            padding: 50px;
+            color: white;
+        }
+
+        .hero-text {
+            max-width: 500px;
+        }
+
+        .hero h1 {
+            font-size: 50px;
+            margin-bottom: 15px;
+        }
+
+        .hero p {
+            font-size: 18px;
+            margin-bottom: 25px;
+        }
+
+        .btn {
+            background-color: #06d6a0;
+            color: #073b4c;
+            padding: 12px 25px;
+            text-decoration: none;
+            border-radius: 25px;
+            display: inline-block;
+        }
+
+        section {
+            padding: 50px 30px;
+            text-align: center;
+        }
+
+        .container {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 25px;
+            margin-top: 30px;
+        }
+
+        .card {
+            background: white;
+            width: 280px;
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 4px 12px #ccc;
+            padding-bottom: 20px;
+        }
+
+        .card img {
+            width: 100%;
+            height: 190px;
+            object-fit: cover;
+        }
+
+        .card h3 {
+            margin: 15px;
+            color: #073b4c;
+        }
+
+        .card p {
+            padding: 5px 12px;
+        }
+
+        .card h4 {
+            color: #06a77d;
+            margin-top: 12px;
+        }
+
+        .offer {
+            background-color: #073b4c;
+            color: white;
+        }
+
+        .offer p {
+            margin: 15px;
+        }
+
+        #contact {
+            background-color: #dff6f0;
+        }
+
+        #contact p {
+            margin: 10px;
+        }
+
+        footer {
+            background-color: #052b38;
+            color: white;
+            text-align: center;
+            padding: 18px;
+        }
+
+        /* Responsive Design */
+
+        @media (max-width: 600px) {
+            header {
+                flex-direction: column;
+                gap: 15px;
+            }
+
+            nav a {
+                display: inline-block;
+                margin: 5px;
+            }
+
+            .hero {
+                height: 350px;
+                padding: 25px;
+            }
+
+            .hero h1 {
+                font-size: 35px;
+            }
+
+            .container {
+                flex-direction: column;
+                align-items: center;
+            }
+
+            .card {
+                width: 100%;
+                max-width: 320px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header>
+        <h2>ExploreX 🌍</h2>
+
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#places">Destinations</a>
+            <a href="#packages">Packages</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <!-- Home Section -->
+    <section class="hero" id="home">
+        <div class="hero-text">
+            <h1>Explore The World</h1>
+
+            <p>
+                Travel beyond boundaries and
+                create unforgettable memories.
+            </p>
+
+            <a href="#places" class="btn">Explore Now</a>
+        </div>
+    </section>
+
+    <!-- Destinations Section -->
+    <section id="places">
+
+        <h2>Popular Destinations</h2>
+
+        <div class="container">
+
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1533105079780-92b9be482077?w=600">
+
+                <h3>Santorini, Greece</h3>
+
+                <p>Beautiful beaches and amazing sunsets.</p>
+
+                <h4>₹25,000</h4>
+            </div>
+
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1518548419970-58e3b4079ab2?w=600">
+
+                <h3>Bali, Indonesia</h3>
+
+                <p>Discover nature and peaceful waterfalls.</p>
+
+                <h4>₹30,000</h4>
+            </div>
+
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1531366936337-7c912a4589a7?w=600">
+
+                <h3>Switzerland</h3>
+
+                <p>Enjoy beautiful mountains and snow.</p>
+
+                <h4>₹45,000</h4>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Packages Section -->
+    <section class="offer" id="packages">
+
+        <h2>Make Your Dream Trip Come True!</h2>
+
+        <p>
+            Special travel packages for your next adventure.
+        </p>
+
+        <a href="#contact" class="btn">View Packages</a>
+
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact">
+
+        <h2>Contact Us</h2>
+
+        <p>Email: explorex@gmail.com</p>
+
+        <p>Phone: +91 98765 43210</p>
+
+    </section>
+
+    <!-- Footer -->
+    <footer>
+
+        <p>© 2026 ExploreX | Travel. Explore. Enjoy.</p>
+
+    </footer>
+
+</body>
+
+</html>
